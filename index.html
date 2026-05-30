@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drag & Drop Uploader</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Drag & Drop File Upload</h1>
+<button id="darkModeBtn">Dark Mode</button><br><br>
+    <!-- Drop Area -->
+    <div class="drop-area" id="dropArea">
+
+      <p>Drag & Drop Image Here</p>
+
+      <span>OR</span>
+
+      <input type="file" id="fileInput"
+      accept=".jpg, .png, .gif"
+       hidden>
+
+      <button id="browseBtn">Browse File</button>
+
+    </div>
+
+    <!-- Error Message -->
+    <p id="error"></p>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+
+      <div class="progress-bar" id="progressBar"></div>
+      <!-- <p id="progressText">0%</p> -->
+  <span id="progressText">0%</span>
+
+</div>
+
+    <!-- Image Preview -->
+    <img id="preview" src="" alt="Preview Image">
+    <button id="removeBtn">Remove Image</button>
+  </div>
+    
+  
+
+  <script src="script.js"></script>
+
+</body>
+</html>
